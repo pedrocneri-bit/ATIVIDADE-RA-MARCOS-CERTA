@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:3000
+
+###
+GET {{baseUrl}}/
+
+###
+GET {{baseUrl}}/usuarios
+
+###
+GET {{baseUrl}}/usuarios?busca=Luna
+
+###
+POST {{baseUrl}}/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Jogador de Teste",
+  "email": "teste@robloxhub.demo"
+}
+
+###
+PUT {{baseUrl}}/usuarios/1
+Content-Type: application/json
+
+{
+  "nome": "Luna Pixel Editada",
+  "email": "luna@robloxhub.demo"
+}
+
+###
+DELETE {{baseUrl}}/usuarios/4
+
+###
+GET {{baseUrl}}/agendamentos
+
+###
+GET {{baseUrl}}/agendamentos?data=2030-06-15
+
+###
+POST {{baseUrl}}/agendamentos
+Content-Type: application/json
+
+{
+  "data_hora": "2030-06-20T14:00:00",
+  "usuario_id": 1
+}
